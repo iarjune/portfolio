@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Platform & Infrastructure Portfolio",
-  description: "Portfolio for Senior Engineering Manager & Lead Infrastructure Architect",
+  title: "Ivan Arjune - Portfolio",
+  description: "Portfolio for Lead Operation Engineer",
 };
 
 export default function RootLayout({
