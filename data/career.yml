@@ -17,15 +17,15 @@ basics:
 
       Whether managing an operations team or acting as a hands-on technical lead, I create clarity, eliminate operational toil, and build systems and teams that scale without unnecessary complexity.
 
-    # Infra & MLOPs Engineer
+    # Infrastructure Engineer
     persona2: |-
-      <b>Production machine learning succeeds or fails on the distributed systems, data pipelines, and operational foundations beneath it.</b> 
+      <b>Good systems engineering is fundamentally about managing complexity. The best solutions aren't necessarily the most sophisticated; they're the simplest architectures that reliably meet the needs of the business.</b>
 
-      As a Lead Infrastructure and MLOps engineer, I bring a systems-first approach—combining Kubernetes orchestration, GitOps, streaming data, and low-latency retrieval—to take ML and data workloads from experimentation into reliable, high-throughput production.
+      I approach engineering holistically, considering how components interact, where systems can fail, how they scale, and what it takes to operate and maintain them over time. Reliability, resilience, security, and maintainability aren't features added after implementation; they're design considerations from the beginning. Through automation, observability, standardization, and disciplined change, I strive to make systems predictable, repeatable, and sustainable. Technology should serve the engineering objectives—not become an objective of its own.
 
-      I have architected event-driven DataOps and MLOps workflows using Argo Workflows, Argo Events, Kubeflow, MLflow, and feature stores, replacing legacy Hadoop and Airflow pipelines with automated, reproducible Kubernetes-native execution. Alongside orchestration, I operate data-intensive and low-latency systems including Kafka, Aerospike, ClickHouse, and Vespa so real-time inference, feature access, and analytical feedback loops scale predictably under production load.
+      I have architected and operated infrastructure spanning physical data centers, private clouds, and multi-account AWS environments. My experience includes engineering hybrid Kubernetes platforms, leading large-scale infrastructure modernization initiatives, for example the zero-downtime migration of 600+ microservices to AWS EKS and the decommissioning of multiple physical data centers.
 
-      My focus is removing operational friction between ML development and production without sacrificing reliability, observability, security guardrails, or cost efficiency—turning ad-hoc model workflows into resilient, production-grade systems.
+      My focus is translating complex infrastructure architectures into scalable, automated, and resilient systems—reducing operational friction while improving availability, performance, security, and cost efficiency. I combine hands-on systems engineering with enterprise technical leadership, guiding cross-functional teams through architecture decisions, infrastructure migrations, and operational transformation.
 
     # Platform Engineer
     persona3: |-
@@ -49,7 +49,7 @@ experience:
     roles:
       - "Staff Platform & Infrastructure Engineer"
     image: "admarketplace.jpg"
-    summary: "Led platform engineering, cloud transformation, zero-downtime datacenter decommissioning, and high-throughput infrastructure supporting ultra-low-latency ad serving."
+    summary: "Led the engineering and modernization of adMarketplace's enterprise infrastructure, spanning private data centers, bare-metal compute, storage, virtualization, networking, and multi-region AWS environments. Architected and operated the foundational systems supporting 600+ microservices and 100+ engineers, while driving large-scale infrastructure automation, cloud migration, and data center decommissioning. Established scalable, reliable infrastructure through systems-level architecture, engineering standardization, and automation."
     tags:
       - Leadership
       - Scrum Master

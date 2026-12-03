@@ -30,8 +30,8 @@ export const personaConfig: Record<
     activeClass: 'bg-[#9a3412] text-white shadow-md shadow-[#9a3412]/20',
   },
   persona2: {
-    buttonLabel: 'Infrastructure / MLOps Engineer',
-    title: 'Infrastructure / MLOps Engineer',
+    buttonLabel: 'Infrastructure Engineer',
+    title: 'Infrastructure Engineer',
     subtitle: 'Architecting & Modernizing multi-cloud systems for max resiliency and efficiency.',
     activeClass: 'bg-[#b45309] text-white shadow-md shadow-[#b45309]/20',
   },
