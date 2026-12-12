@@ -135,7 +135,7 @@ export default function Hero({
                 />
               </a>
               <a
-                href="https://calendly.com/iarjune/new-meeting/"
+                href="https://calendly.com/iarjune"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Schedule a meeting"
