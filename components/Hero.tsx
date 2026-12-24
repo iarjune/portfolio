@@ -120,7 +120,7 @@ export default function Hero({
               </a>
 
               <a
-                href="https://www.linkedin.com/in/ivan-arjune-37350519/"
+                href="https://www.linkedin.com/in/ivan-arjune/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn Profile"
