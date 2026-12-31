@@ -7,17 +7,17 @@ basics:
   location: "New York, NY"
   status: " Available to Lead your Ops Teams [DevOps | DevEx | SRE | Infra | Platform]"
   value_props:
-    # Lead Ops Engineer and Mgmt
+    # DevOps_SRE
     persona1: |-
       <b>Great engineering organizations don't scale by throwing more people or tools at operational bottlenecks—they scale through automation, resilient architecture, and engineering practices that make reliability and efficiency the default.</b>
 
       Combining deep systems engineering with hands-on leadership across infrastructure, SRE, platform engineering, and MLOps, I bridge technical execution and team management to keep production systems fast, reliable, and cost-effective.
 
-      I have led the modernization of legacy environments into cloud-native Kubernetes platforms, migrating 600+ microservices to AWS with zero downtime and cutting company-wide cloud spend by 50% through automation and intelligent resource management. Alongside building self-service capabilities for 100+ engineers, I have mentored 15+ engineers, aligned cross-functional teams around architectural standards, and strengthened observability, incident readiness, and operational resilience.
+      I have led the modernization of legacy environments into cloud-native Kubernetes platforms, migrating 600+ microservices to AWS with zero downtime and cutting org-wide cloud spend by 50% through automation and intelligent resource management. Alongside building self-service capabilities for 100+ engineers, I have mentored engineers, aligned cross-functional teams around architectural standards, and strengthened observability, incident readiness, and operational resilience.
 
       Whether managing an operations team or acting as a hands-on technical lead, I create clarity, eliminate operational toil, and build systems and teams that scale without unnecessary complexity.
 
-    # Infrastructure Engineer
+    # Cloud_Infra Engineer
     persona2: |-
       <b>Good systems engineering is fundamentally about managing complexity. The best solutions aren't necessarily the most sophisticated; they're the simplest architectures that reliably meet the needs of the business.</b>
 
@@ -38,8 +38,8 @@ basics:
       My philosophy is to engineer away friction without engineering away control, and my goal is simple: build platforms that make engineering teams faster, systems more resilient, and operational complexity progressively less visible.
 
 resumes:
-  persona1: "https://raw.githubusercontent.com/iarjune/portfolio/main/data/resumes/Ivan.Arjune.347-781-4826_Lead.pdf"
-  persona2: "https://raw.githubusercontent.com/iarjune/portfolio/main/data/resumes/Ivan.Arjune.347-781-4826_Infra.pdf"
+  persona1: "https://raw.githubusercontent.com/iarjune/portfolio/main/data/resumes/Ivan.Arjune.347-781-4826_DevOps_SRE.pdf"
+  persona2: "https://raw.githubusercontent.com/iarjune/portfolio/main/data/resumes/Ivan.Arjune.347-781-4826_Cloud_Infra.pdf"
   persona3: "https://raw.githubusercontent.com/iarjune/portfolio/main/data/resumes/Ivan.Arjune.347-781-4826_Platform.pdf"
 
 experience:
@@ -47,7 +47,7 @@ experience:
     location: "New York, NY"
     tenure: "Oct 2016 – May 2026"
     roles:
-      - "Staff Platform & Infrastructure Engineer"
+      - "Staff Platform, Infrastructure, DevOps, Cloud Engineer and Manager"
     image: "admarketplace.jpg"
     summary: "Led the engineering and modernization of adMarketplace's enterprise infrastructure, spanning private data centers, bare-metal compute, storage, virtualization, networking, and multi-region AWS environments. Architected and operated the foundational systems supporting 600+ microservices and 100+ engineers, while driving large-scale infrastructure automation, cloud migration, and data center decommissioning. Established scalable, reliable infrastructure through systems-level architecture, engineering standardization, and automation."
     tags:
@@ -76,7 +76,7 @@ experience:
 
     achievements:
       - title: Platform Leadership, Engineering Scale & Governance
-        story: Starting as one of two engineers managing the entire infrastructure footprint before post-COVID expansion, grew and led a cross-functional team of 15+ platform, DevOps, and infrastructure engineers. Managed end-to-end team hiring, career development, and engineering governance while bridging product requirements with hosting infrastructure. Acted as Scrum Master to align strategic planning, manage risk, and drive execution across teams, while serving on the Architecture Review Board (ARB) and engineering guilds. Spearheaded developer engagement through weekly open office hours, tech talks, and feedback loops directly integrated into developer portals, using DevEx metrics (build times, deployment frequency, MTTR) to continuously improve engineering velocity and software quality. Organized annual offsite team-building events for the entire tech org (50+).
+        story: Starting as one of two engineers managing the entire infrastructure footprint before post-COVID expansion, grew and led a cross-functional team of up to 15 platform, DevOps, and infrastructure engineers. Managed end-to-end team hiring, career development, and engineering governance while bridging product requirements with hosting infrastructure. Acted as Scrum Master to align strategic planning, manage risk, and drive execution across teams, while serving on the Architecture Review Board (ARB) and engineering guilds. Spearheaded developer engagement through weekly open office hours, tech talks, and feedback loops directly integrated into developer portals, using DevEx metrics (build times, deployment frequency, MTTR) to continuously improve engineering velocity and software quality. Organized annual offsite team-building events for the entire tech org (50+).
 
       - title: Multi-Account EKS Cloud Infrastructure & Progressive GitOps Platform
         story: Built and scaled the foundational AWS cloud infrastructure and Kubernetes (EKS) hosting environment from the ground up across a multi-account, multi-cluster architecture (dev, stage, prod, and mgmt). Architected a self-service, API-driven GitOps and CI/CD ecosystem using Argo CD, Argo Workflows, Argo Events, Argo Rollouts, and Kustomize. Standardized automated release engineering with progressive deployment strategies (canary/blue-green) and automated promotion gates across dev, stage, and prod environments, achieving 100% platform adoption across 100+ engineers with zero manual intervention.
@@ -85,13 +85,13 @@ experience:
         story: Centralized developer autonomy by constructing an Internal Developer Portal (IDP) backed by developer-managed Golden Path scaffolding templates, REST APIs, and Crossplane orchestration. Provided 100+ engineers with full self-service autonomy over environment provisioning, service onboarding, event-driven pipelines, and experimentation setups. This standardized scaffolding eliminated operational friction and cognitive overhead, allowing product teams to seamlessly onboard and manage microservices across all environments.
 
       - title: CI/CD Pipeline Modernization, DevSecOps & Compliance
-        story: Executed a full-scale CI/CD transformation by migrating 500+ repositories from Bitbucket Server to Bitbucket Cloud, and ultimately consolidating 900+ repositories onto GitHub Actions and Kubernetes-native Argo Workflows. Replaced legacy Jenkins/Ansible build systems with containerized pipelines and custom Python libraries. Integrated Snyk, JFrog Artifactory, SonarQube/SonarCloud, and Akeyless (HashiCorp Vault) for automated static analysis, container vulnerability scanning, and pod secret injection. Automated Software Bill of Materials (SBOM) generation and zero-day patch pipelines, authoring security control procedures and deploying Open Policy Agent (OPA) guardrails that directly enabled the company to achieve SOC 2 certification.
+        story: Executed a full-scale CI/CD transformation by migrating 500+ repositories from Bitbucket Server to Bitbucket Cloud, and ultimately consolidating 900+ repositories onto GitHub Actions and Kubernetes-native Argo Workflows. Replaced legacy Jenkins/Ansible build systems with containerized pipelines and custom Python libraries. Integrated Snyk, JFrog Artifactory, JFrog Xray, SonarQube/SonarCloud, and Akeyless (HashiCorp Vault) for automated static analysis, container vulnerability scanning, and pod secret injection. Automated Software Bill of Materials (SBOM) generation and zero-day patch pipelines, authoring security control procedures and deploying Open Policy Agent (OPA) guardrails that directly enabled the company to achieve SOC 2 certification.
 
       - title: High-Throughput Distributed Systems, Vector Search & MLOps
         story: Designed, operated, and maintained high-availability, multi-region messaging, caching, and database infrastructure—including Apache Kafka (MSK, MirrorMaker, Connect), RabbitMQ, Aerospike, ClickHouse, and Vespa Cloud vector databases—delivering sub-50ms latency for ultra-high-throughput distributed ad-serving pipelines. Modernized data engineering and MLOps by replacing legacy Hadoop, Spark, Airflow, Django, Azkaban, and EMR setups with a unified cloud-native platform using Argo Workflows, Kubeflow, MLflow, and Feature Stores. Built automated model retraining pipelines triggered by metric drift detection and optimized Vespa schemas (services.xml) and multi-phase tensor ranking for real-time hybrid search (Vector + BM25).
 
       - title: FinOps Strategy, Cloud Optimization & Guardrailed AI Adoption
-        story: Reduced company-wide cloud OpEx by 50% ($600K+ in annualized OpEx savings) — achieving massive annual savings on DataOps and MLOps workloads—by implementing dynamic autoscaling via Karpenter and Kubernetes Horizontal Pod Autoscaling (HPA) to optimize spot instance utilization and right-sizing. Consolidated cloud services by leveraging open-source components and pipeline automations in Argo Workflows and Kubernetes to drastically reduce Databricks compute costs, while migrating data engineering workloads off Airflow and Django to enable massive scale. Developed an automated Kubernetes resource inventory and reconciliation tool using AI workflows, labeling cluster resources to feed granular cost data into Datadog dashboards. Evaluated and safely deployed AI-assisted development tools (Claude Code, Windsurf, GitHub Copilot, ChatGPT) by building centralized LLM proxy gateways equipped with automated PII sanitization to strictly enforce corporate data compliance.
+        story: Reduced org-wide cloud OpEx by 50% ($600K+ in annualized OpEx savings) — achieving massive annual savings on DataOps and MLOps workloads—by implementing dynamic autoscaling via Karpenter and Kubernetes Horizontal Pod Autoscaling (HPA) to optimize spot instance utilization and right-sizing. Consolidated cloud services by leveraging open-source components and pipeline automations in Argo Workflows and Kubernetes to drastically reduce Databricks compute costs, while migrating data engineering workloads off Airflow and Django to enable massive scale. Developed an automated Kubernetes resource inventory and reconciliation tool using AI workflows, labeling cluster resources to feed granular cost data into Datadog dashboards. Evaluated and safely deployed AI-assisted development tools (Claude Code, Windsurf, GitHub Copilot, ChatGPT) by building centralized LLM proxy gateways equipped with automated PII sanitization to strictly enforce corporate data compliance.
 
       - title: Enterprise Observability & Incident Governance
         story: Streamlined a fragmented legacy monitoring stack (Prometheus, ELK/Graylog, Nagios, Catchpoint, Logstash, Filebeat, Telegraf, Graphite, Grafana) into a unified enterprise observability platform based on Datadog (APM Tracing & Logs). Implemented Linkerd service mesh in non-production environments for QE observability, contract testing shift-left, and distributed latency troubleshooting. Connected Datadog directly with PagerDuty for real-time incident routing and automated alert escalations, significantly reducing MTTR across mission-critical ad-serving pipelines.
@@ -105,7 +105,7 @@ experience:
     detailed_achievements:
       - category: "Platform Engineering & Leadership"
         bullets:
-          - "Led, managed, and mentored cross-functional platform engineering teams of 15+ engineers, driving hiring, career development, and engineering quality."
+          - "Led, managed, and mentored cross-functional platform engineering teams of up to 15 engineers, driving hiring, career development, and engineering quality."
           - "Acted as Scrum Master managing daily risk, strategic planning, cross-functional alignment, drift, and scope course-correction."
           - "Served as an active member of the Architecture Review Board (ARB) and engineering guilds."
           - "Hosted weekly open office hours, bi-monthly tech talks, workshops, and fireside chats; integrated feedback collection directly into developer portals."
@@ -114,10 +114,11 @@ experience:
 
       - category: "Cloud Infrastructure, EKS & GitOps"
         bullets:
-          - "Built and managed multi-account, multi-region AWS Kubernetes (EKS) hosting infrastructure across 4 accounts (dev, stage, prod, mgmt)."
+          - "Built and managed multi-account, multi-region AWS Kubernetes (EKS) hosting infrastructure across 7 environments."
           - "Orchestrated a Kubernetes-native, self-service GitOps platform using Argo CD, Argo Workflows, Argo Events, Argo Rollouts, and Kustomize with 100% team adoption."
           - "Built a centralized Internal Developer Portal (IDP) with developer-managed Golden Path templates and automated scaffolding."
           - "Empowered 100+ engineers with self-service autonomy over cloud/on-prem provisioning, app onboarding, and experimentation environments via REST APIs."
+          - "Modernized Kubernetes ingress infrastructure by migrating 300+ workloads from legacy Ingress resources to AWS Gateway API, standardizing traffic routing, TLS termination, and gateway-level policy enforcement."
           - "Established global point of presence in AWS using Terraform to enhance edge-serving capabilities."
           - "EKS cluster bootstrapping and management delivered via Argo CD GitOps pipelines."
           - "Designed workflow automation using Argo Workflows, Crossplane, Terraform, and GitOps to eliminate manual provisioning and cognitive load."
@@ -134,29 +135,25 @@ experience:
         bullets:
           - "Migrated 500 repos from Bitbucket Server to Bitbucket Cloud, and consolidated 900+ repos to GitHub Actions and Argo Workflows."
           - "Modernized legacy Jenkins and Ansible CI/CD pipelines by building containerized workflows and custom Python libraries."
-          - "Integrated Snyk, JFrog Artifactory, SonarQube/SonarCloud, and Akeyless (Vault) into CI/CD pipelines for static analysis, container scanning, and secrets injection."
           - "Implemented automated Software Bill of Materials (SBOM) generation, zero-day patch automation, and Open Policy Agent (OPA) guardrails supporting SOC 2 certification."
-          - "Integrated Snyk, JFrog Xray, SonarQube/SonarCloud, and license compliance tools directly into automated CI/CD pipelines for static analysis and container vulnerability scanning."
+          - "Integrated Snyk, JFrog Artifactory & Xray, SonarQube/SonarCloud, Akeyless (Vault) and license compliance tools directly into automated CI/CD pipelines for static analysis and container vulnerability scanning."
           - "Integrated web identity and service accounts into the SDLC, alongside Akeyless (HashiCorp Vault) for K8s pod secrets injection."
           - "Replaced Docker Compose and manual QA with Argo WF/CD full integration testing pipelines, contract testing, and declarative validation tests."
 
       - category: "Data Infrastructure, Vector Search & MLOps"
         bullets:
           - "Designed and operated high-availability Apache Kafka (MSK, MirrorMaker, Kafka Connect), RabbitMQ, Aerospike, and ClickHouse clusters for ultra-low-latency pipelines."
-          - "Deployed production Vespa Cloud search infrastructure, optimizing schemas (services.xml), multi-phase tensor ranking, and real-time Kafka ingestion for sub-50ms hybrid search."
+          - "Deployed production Vespa Cloud search infrastructure, optimizing schemas (services.xml), multi-phase tensor ranking, and real-time Kafka ingestion for 15,000+ peak QPS at sub-20ms latency search."
           - "Built MLOps workflows leveraging Argo Events, Argo Workflows, Kubeflow, MLflow, and Feature Stores for automated drift-based model retraining."
-          - "Migrated legacy Hadoop, Spark, Airflow, Azkaban, and Django Data Eng workloads to Kubernetes-native Argo Workflows."
-          - "Deployed production Vespa Cloud search infrastructure, optimizing schema definitions (services.xml), multi-phase tensor ranking, and real-time streaming ingestion via Kafka for sub-50ms hybrid search (Vector + BM25) at high QPS."
-          - "Built DataOps and MLOps workflows leveraging Argo Events, Argo Workflows, Kubeflow, MLflow, and Feature Stores to automatically trigger model retraining based on metric drift detection, replacing legacy Hadoop, Spark, Airflow, Azkaban, Django, and AWS EMR setups."
+          - "Migrated DataOps legacy Hadoop, Spark, Airflow, Azkaban, and Django Data Eng workloads to Kubernetes-native Argo Workflows."
 
       - category: "FinOps, Observability & AI Tooling"
         bullets:
-          - "Cut company-wide OpEx/cloud spend by 50% ($600K+ in annualized OpEx savings) on AI, DataOps/MLOps, observability and  compute resources.  Utilized tools such as GitOps, Datadog, Karpenter, HPA, VPA, LLM proxies/ API gateways, and optimized Databricks compute."
+          - "Cut org-wide OpEx/cloud spend by 50% ($600K+ in annualized OpEx savings) on AI, DataOps/MLOps, observability and  compute resources.  Utilized tools such as GitOps, Datadog, Karpenter, HPA, VPA, LLM proxies/ API gateways, and optimized Databricks compute."
           - "Evaluated and rolled out AI tools (Claude Code, Windsurf, GitHub Copilot, ChatGPT) via centralized LLM proxy gateways with automated PII sanitization."
-          - "Replaced legacy monitoring (ELK, Nagios, Prometheus, Grafana, Logstash) with a unified Datadog (APM/Logs) and OpenTelemetry (OTel) stack integrated with PagerDuty."
           - "Deployed Linkerd service mesh in lower environments for QE observability and latency troubleshooting."
           - "Consolidated cloud services by leveraging open-source components and pipeline automations in Argo Workflows and Kubernetes to drastically cut Databricks compute costs for data engineering."
-          - "Replaced fragmented legacy monitoring tools (Prometheus, ELK/Graylog, Nagios, Catchpoint, Logstash, Filebeat, Telegraf, Graphite, Grafana) with a standardized Datadog (APM Tracing, Logs, Metrics and Alert Mgmt)"
+          - "Replaced legacy monitoring tools (Prometheus, ELK/Graylog, Nagios, Catchpoint, Logstash, Filebeat, Telegraf, Graphite, Grafana) with a standardized Datadog (APM Tracing, Logs, Metrics and Alert Mgmt)"
 
   - company: "Collective"
     location: "New York, NY"

@@ -24,14 +24,14 @@ export const personaConfig: Record<
   }
 > = {
   persona1: {
-    buttonLabel: 'Lead Ops Engineer',
-    title: 'Lead Ops Engineer',
-    subtitle: 'Strategic Operations Leadership, Digital Transformation, and Platform Scale',
+    buttonLabel: 'SRE & DevOps Engineer',
+    title: 'SRE & DevOps Engineer',
+    subtitle: 'Engineering Reliable Systems & Automated Delivery at Scale for 20+ Years.',
     activeClass: 'bg-[#9a3412] text-white shadow-md shadow-[#9a3412]/20',
   },
   persona2: {
-    buttonLabel: 'Infrastructure Engineer',
-    title: 'Infrastructure Engineer',
+    buttonLabel: 'Cloud & Infrastructure Engineer',
+    title: 'Cloud & Infrastructure Engineer',
     subtitle: 'Architecting & Modernizing multi-cloud systems for max resiliency and efficiency.',
     activeClass: 'bg-[#b45309] text-white shadow-md shadow-[#b45309]/20',
   },
